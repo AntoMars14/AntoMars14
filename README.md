@@ -23,7 +23,3 @@ Computer Science (MSc) graduate focused on software engineering, full-stack & cr
 - **Backend & Databases:** Spring Boot, .NET, REST APIs, Microsoft SQL Server, MySQL, ChromaDB
 - **AI/ML & Big Data:** Ollama, LlamaIndex, scikit-learn, FaceONNX, Apache Spark, Apache Kafka, Hadoop
 - **DevOps & Tools:** Docker, Git, GitHub
-
-## 📫 Let's Connect
-
-- **LinkedIn:** [linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile)
