@@ -1,8 +1,6 @@
 # 👋 Hi, I'm Antonio
 
-Computer Science (MSc) graduate focused on software engineering, full-stack & cross-platform development, and applied AI. I work across Java, C#, SQL, Python, TypeScript, JavaScript and Flutter, and I care about writing clean, maintainable, and scalable code.
-
-I've built software applications and data pipelines across internship, academic, and independent projects, from a **.NET computer vision plugin** at Knoway Systems to **cross-platform mobile apps**, **RAG systems**, and **PWAs**. My academic research focuses on **languages and tools for the specification and analysis of quantum programs** (MSc thesis) and **reinforcement and imitation learning with Unity ML-Agents** (BSc thesis).
+Computer Science (MSc) graduate focused on software engineering, full-stack & cross-platform development, and applied AI. I work across Java, C#, SQL, Python, TypeScript, JavaScript and Flutter, and I care about writing clean, maintainable, and scalable code. I've built software applications and data pipelines across internship, academic, and independent projects, from a **.NET computer vision plugin** at Knoway Systems to **cross-platform mobile apps**, **RAG systems**, and **PWAs**. My academic research focuses on **languages and tools for the specification and analysis of quantum programs** (MSc thesis) and **reinforcement and imitation learning with Unity ML-Agents** (BSc thesis).
 
 ## 🚀 Featured Projects
 
