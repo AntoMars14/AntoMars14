@@ -4,8 +4,6 @@ Computer Science (MSc) graduate focused on software engineering, full-stack & cr
 
 I've built software applications and data pipelines across internship, academic, and independent projects, from a **.NET computer vision plugin** at Knoway Systems to **cross-platform mobile apps**, **RAG systems**, and **PWAs**. My academic research focuses on **languages and tools for the specification and analysis of quantum programs** (MSc thesis) and **reinforcement and imitation learning with Unity ML-Agents** (BSc thesis).
 
----
-
 ## 🚀 Featured Projects
 
 - **[Local Events & POI PWA](https://github.com/SPM-25-26/NAM)** *(PWA · .NET · React · REST APIs · AI Chatbot)* — Team-developed Progressive Web App (Agile/Scrum) for discovering local events and Points of Interest, enhanced with an integrated AI assistant.
@@ -19,8 +17,6 @@ I've built software applications and data pipelines across internship, academic,
 - **Document-Based RAG Assistant** *(Python · Ollama · LlamaIndex · ChromaDB)* — Local Retrieval-Augmented Generation architecture combining semantic vector search with local LLM inference for grounded document Q&A.
 - **Real-Time CPS Big Data Pipeline** *(Apache Kafka · ThingsBoard · IoT)* — Real-time streaming pipeline ingesting sensor data from a dewatering Cyber-Physical System via Kafka (Spooldir connector & IoT simulator) into ThingsBoard through a custom IoT Gateway plugin, with live dashboards and alerting.
 - **Quantum Programs Specification & Analysis** — MSc Thesis (Quantum Computing · Formal Methods · Rocq) — Research and development of languages and tools for the formal specification and analysis of quantum programs.
-  
----
 
 ## 🔧 Tech Stack
 
@@ -29,8 +25,6 @@ I've built software applications and data pipelines across internship, academic,
 - **Backend & Databases:** Spring Boot, .NET, REST APIs, Microsoft SQL Server, MySQL, ChromaDB
 - **AI/ML & Big Data:** Ollama, LlamaIndex, scikit-learn, FaceONNX, Apache Spark, Apache Kafka, Hadoop
 - **DevOps & Tools:** Docker, Git, GitHub
-
----
 
 ## 📫 Let's Connect
 
